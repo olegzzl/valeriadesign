@@ -6,7 +6,7 @@ export const LANGS: { key: Lang; label: string }[] = [
   { key: 'ru', label: 'RU' },
 ];
 
-export const CATEGORY_ORDER: CategoryKey[] = ['shop', 'corporate', 'landing', 'services', 'blog'];
+export const CATEGORY_ORDER: CategoryKey[] = ['shop', 'corporate', 'photostudio', 'landing', 'services', 'blog'];
 
 export interface UiDict {
   brand: string;
@@ -140,7 +140,7 @@ const ru: UiDict = {
   collapse: 'Свернуть',
   filterAria: 'Тип сайта',
   all: 'Все',
-  categories: { shop: 'Магазины', corporate: 'Корпоративные', landing: 'Лендинги', services: 'Услуги', blog: 'Блоги' },
+  categories: { shop: 'Магазины', corporate: 'Корпоративные', photostudio: 'Фотостудии', landing: 'Лендинги', services: 'Услуги', blog: 'Блоги' },
   collection: 'КОЛЛЕКЦИЯ',
   projects: (n) => {
     const mod10 = n % 10;
@@ -265,7 +265,7 @@ const uk: UiDict = {
   collapse: 'Згорнути',
   filterAria: 'Тип сайту',
   all: 'Усі',
-  categories: { shop: 'Магазини', corporate: 'Корпоративні', landing: 'Лендинги', services: 'Послуги', blog: 'Блоги' },
+  categories: { shop: 'Магазини', corporate: 'Корпоративні', photostudio: 'Фотостудії', landing: 'Лендинги', services: 'Послуги', blog: 'Блоги' },
   collection: 'КОЛЕКЦІЯ',
   projects: (n) => {
     const mod10 = n % 10;
@@ -390,7 +390,7 @@ const en: UiDict = {
   collapse: 'Collapse',
   filterAria: 'Site type',
   all: 'All',
-  categories: { shop: 'Shops', corporate: 'Corporate', landing: 'Landings', services: 'Services', blog: 'Blogs' },
+  categories: { shop: 'Shops', corporate: 'Corporate', photostudio: 'Photo studios', landing: 'Landings', services: 'Services', blog: 'Blogs' },
   collection: 'COLLECTION',
   projects: (n) => `${n} ${n === 1 ? 'project' : 'projects'}`,
   fitPrefix: 'Best for:',

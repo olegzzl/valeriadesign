@@ -36,7 +36,7 @@
   {
     "id": "studio19",
     "title": "STUDIO 19",
-    "category": "corporate",
+    "category": "photostudio",
     "url": "https://studio-19-pl.vercel.app/#hero",
     "shots": { "pc": "assets/shots/studio19-pc.webp", "mobile": "assets/shots/studio19-mobile.webp" },
     "description": {
@@ -170,23 +170,6 @@
     }
   },
   {
-    "id": "neuralmind",
-    "title": "NEURALMIND",
-    "category": "services",
-    "url": "https://psyhology-8jft.vercel.app/",
-    "shots": { "pc": "assets/shots/neuralmind-pc.webp", "mobile": "assets/shots/neuralmind-mobile.webp" },
-    "description": {
-      "ru": "Сайт частного психолога в тёмной «нейро»-эстетике: анимированный фон-нейросеть, сильный эмоциональный заголовок, блоки метода и терапии, счётчики статистики, финальная форма записи.",
-      "uk": "Сайт приватного психолога в темній «нейро»-естетиці: анімований фон-нейромережа, сильний емоційний заголовок, блоки методу й терапії, лічильники статистики, фінальна форма запису.",
-      "en": "A private psychologist’s site in a dark neuro aesthetic: animated neural background, a strong emotional headline, method and therapy sections, statistics counters, closing booking form."
-    },
-    "fit": {
-      "ru": "Психологам, психотерапевтам, коучам, гипнологам, репетиторам, юристам частной практики — экспертам, которые продают личные консультации.",
-      "uk": "Психологам, психотерапевтам, коучам, гіпнологам, репетиторам, юристам приватної практики — експертам, які продають особисті консультації.",
-      "en": "Psychologists, psychotherapists, coaches, hypnotherapists, tutors, private-practice lawyers — experts selling one-to-one consultations."
-    }
-  },
-  {
     "id": "timer303",
     "title": "303 Screen Break Timer",
     "category": "landing",
@@ -202,6 +185,23 @@
       "ru": "Разработчикам приложений и сервисов, IT-командам, стартапам и всем, кто продаёт софт с сайта.",
       "uk": "Розробникам застосунків і сервісів, IT-командам, стартапам і всім, хто продає софт із сайту.",
       "en": "App and service developers, IT teams, startups — anyone selling software from a website."
+    }
+  },
+  {
+    "id": "frame",
+    "title": "FRAME Photo Studio",
+    "category": "photostudio",
+    "url": "https://zingy-chimera-38e849.netlify.app/",
+    "shots": { "pc": "assets/shots/frame-pc.webp", "mobile": "assets/shots/frame-mobile.webp" },
+    "description": {
+      "ru": "Сайт фотостудии с почасовой арендой залов: обзор пространств Illume, Inspire и Industrial, подробные таблицы цен по времени, блок студийного оборудования (Godox), галерея, FAQ и интерактивный календарь онлайн-бронирования с расчётом стоимости.",
+      "uk": "Сайт фотостудії з погодинною орендою залів: огляд просторів Illume, Inspire та Industrial, детальні таблиці цін за часом, блок студійного обладнання (Godox), галерея, FAQ та інтерактивний календар онлайн-бронювання з розрахунком вартості.",
+      "en": "A photo studio site with hourly hall rental: overview of Illume, Inspire and Industrial spaces, detailed duration-based pricing tables, studio lighting equipment (Godox), gallery, FAQ and an interactive online booking calendar with cost calculation."
+    },
+    "fit": {
+      "ru": "Фотостудиям, видеостудиям, коворкингам, студиям йоги и танцев, репетиционным базам и пространствам для мероприятий — бизнесу с почасовой арендой и выбором слотов.",
+      "uk": "Фотостудіям, відеостудіям, коворкінгам, студіям йоги й танців, репетиційним базам і просторам для подій — бізнесу з погодинною орендою та вибором слотів.",
+      "en": "Photo and video studios, coworkings, yoga and dance studios, rehearsal rooms and event spaces — businesses with hourly rental and time-slot booking."
     }
   }
 ]

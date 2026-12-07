@@ -1,5 +1,5 @@
 export type Lang = 'ru' | 'uk' | 'en';
-export type CategoryKey = 'shop' | 'corporate' | 'landing' | 'blog' | 'services';
+export type CategoryKey = 'shop' | 'corporate' | 'photostudio' | 'landing' | 'blog' | 'services';
 export interface LocalizedText { ru: string; uk: string; en: string }
 export interface Project {
   id: string;
