@@ -225,9 +225,6 @@ export const HomeScreen: React.FC<HomeProps> = ({ lang, projects, filter, setFil
                   <p className="project-fit">
                     <strong>{t.fitPrefix}</strong> {p.fit[lang]}
                   </p>
-                  <div className="project-offer">
-                    <span className="project-price">{t.price}</span>
-                  </div>
                   <div className="project-bottom">
                     <button type="button" className="primary-cta" onClick={() => onRequest('order', p.id)}>
                       {t.cardOrder} ↗
@@ -293,6 +290,17 @@ export const HomeScreen: React.FC<HomeProps> = ({ lang, projects, filter, setFil
             <p className="connection-status">{t.contactStatus}</p>
           </section>
 
+          <div className="catalog-footer">
+            <Pixel />
+            <button
+              type="button"
+              aria-label={t.toTop}
+              onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+            >
+              ↑
+            </button>
+          </div>
+
           <section className="contacts-block" id="contacts" aria-label={t.menuContacts}>
             <SocialLinks t={t} align="start" className="social-large" />
           </section>
@@ -305,20 +313,6 @@ export const HomeScreen: React.FC<HomeProps> = ({ lang, projects, filter, setFil
               <p className="footer-geo">{t.geoFooter}</p>
             </div>
           </footer>
-
-          <div className="catalog-footer">
-            <Pixel />
-            <span>
-              {t.endCollection} / {total}
-            </span>
-            <button
-              type="button"
-              aria-label={t.toTop}
-              onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-            >
-              ↑
-            </button>
-          </div>
         </div>
       </div>
     </main>
